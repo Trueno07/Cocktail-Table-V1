@@ -1,0 +1,64 @@
+2026-12-29 18:37:54,974 : INFO : root : Loading config.
+2026-12-29 18:37:54,974 : INFO : root : Raw command line: -xtb
+2026-12-29 18:37:55,129 : INFO : ConfigProcessor : Config spec file cache created: C:\Users\lmirt\AppData\Local\Temp\config_spec.mpf_cache
+2026-12-29 18:37:55,129 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-29 18:37:55,130 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-12-29 18:37:55,181 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\mpfconfig.yaml
+2026-12-29 18:37:55,181 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\Documents\Cocktail-Table-V1\config\config.yaml.
+2026-12-29 18:37:55,198 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\Documents\Cocktail-Table-V1\config\config.yaml
+2026-12-29 18:37:55,199 : INFO : ConfigProcessor : Config file cache created: C:\Users\lmirt\AppData\Local\Temp\93205e9bd6f527d87cf32a4df7c80dc5.mpf_cache
+2026-12-29 18:37:55,506 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2026-12-29 18:37:55,522 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2026-12-29 18:37:55,522 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\Documents\Cocktail-Table-V1\modes\attract\config\attract.yaml.
+2026-12-29 18:37:55,536 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\Documents\Cocktail-Table-V1\modes\attract\config\attract.yaml
+2026-12-29 18:37:55,537 : INFO : ConfigProcessor : Config file cache created: C:\Users\lmirt\AppData\Local\Temp\4ce60d531c2f07411ff1cd6cd289dce3.mpf_cache
+2026-12-29 18:37:55,538 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\modes\game\config\game.yaml.
+2026-12-29 18:37:55,543 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf\modes\game\config\game.yaml
+2026-12-29 18:37:55,543 : INFO : ConfigProcessor : Config file cache created: C:\Users\lmirt\AppData\Local\Temp\b34a2e8f325e5f004739582ea84a5393.mpf_cache
+2026-12-29 18:37:55,544 : INFO : ConfigProcessor : Loading config from cache: C:\Users\lmirt\AppData\Local\Temp\4ce60d531c2f07411ff1cd6cd289dce3.mpf_cache
+2026-12-29 18:37:55,563 : INFO : ConfigProcessor : Loading config from file C:\Users\lmirt\Documents\Cocktail-Table-V1\modes\base\config\base.yaml.
+2026-12-29 18:37:55,576 : INFO : ConfigProcessor : Loading config: C:\Users\lmirt\Documents\Cocktail-Table-V1\modes\base\config\base.yaml
+2026-12-29 18:37:55,577 : INFO : ConfigProcessor : Config file cache created: C:\Users\lmirt\AppData\Local\Temp\627cdd782ab489a4dee6df7d6d91cab5.mpf_cache
+2026-12-29 18:37:55,578 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-29 18:37:55,578 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-12-29-18-37-54-mpf-PinBall-Laptop.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'C:\\Users\\lmirt\\Documents\\Cocktail-Table-V1\\logs\\2026-12-29-18-37-54-mpf-PinBall-Laptop.log'}
+2026-12-29 18:37:55,578 : INFO : Machine : MPF path: C:\Users\lmirt\mpf-venv\Lib\site-packages\mpf
+2026-12-29 18:37:55,578 : INFO : Machine : Machine path: C:\Users\lmirt\Documents\Cocktail-Table-V1
+2026-12-29 18:37:55,578 : INFO : Machine : Platform: win32
+2026-12-29 18:37:55,578 : INFO : Machine : Python executable location: C:\Users\lmirt\mpf-venv\Scripts\python.exe
+2026-12-29 18:37:55,578 : INFO : Machine : Python version: 3.14.11 (64-bit)
+2026-12-29 18:37:55,580 : INFO : Machine : Initializing MPF...
+2026-12-29 18:37:58,363 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,386 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,386 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,386 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,386 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.14.11', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26300-SP0', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26300', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,668 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'C:\\Users\\lmirt\\Documents\\Cocktail-Table-V1\\logs\\2026-12-29-18-37-54-mpf-PinBall-Laptop.log', 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,669 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-29 18:37:58,677 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-12-29 18:37:58,680 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-12-29 18:37:58,681 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-12-29 18:37:58,682 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-12-29 18:37:58,683 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-12-29 18:37:58,683 : INFO : Mode.attract : Started. Priority: 10
+2026-12-29 18:37:58,683 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-12-29 18:37:58,683 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-12-29 18:37:58,683 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-12-29 18:37:58,683 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]
+2026-12-29 18:38:08,323 : ERROR : Machine : SIGINT received
+2026-12-29 18:38:08,324 : INFO : Machine : Shutting down...
+2026-12-29 18:38:08,325 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-12-29 18:38:08,327 : INFO : root : MPF run loop ended.
